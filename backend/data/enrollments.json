@@ -1,0 +1,27 @@
+[
+  {
+    "id": "enroll-1783072871378",
+    "studentId": "student-1",
+    "courseId": "course-1",
+    "courseTitle": "Java Fundamentals: Beginner Basics",
+    "difficulty": "Beginner",
+    "completedLessons": [
+      "lesson-2",
+      "lesson-1",
+      "lesson-3",
+      "lesson-4",
+      "lesson-5",
+      "lesson-6",
+      "lesson-7",
+      "lesson-8",
+      "lesson-9",
+      "lesson-10",
+      "lesson-11",
+      "lesson-12",
+      "lesson-13"
+    ],
+    "progressPercent": 100,
+    "enrolledAt": "2026-07-03T10:01:11.378Z",
+    "lastUpdated": "2026-07-03T10:02:17.980Z"
+  }
+]

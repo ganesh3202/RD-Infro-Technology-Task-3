@@ -1,0 +1,810 @@
+[
+  {
+    "id": "course-1",
+    "title": "Java Fundamentals: Beginner Basics",
+    "description": "Learn the absolute basics of Java, from setup to variables, operators, and basic user inputs.",
+    "instructor": "Dr. James Gosling",
+    "duration": "8 hours",
+    "difficulty": "Beginner",
+    "category": "Core Java",
+    "lessons": [
+      {
+        "id": "lesson-1",
+        "title": "Introduction to Java",
+        "duration": "15 mins",
+        "content": "Java is a class-based, object-oriented, multi-platform, secure programming language developed by Sun Microsystems in 1995. Its core philosophy is 'Write Once, Run Anywhere' (WORA)."
+      },
+      {
+        "id": "lesson-2",
+        "title": "Features of Java",
+        "duration": "20 mins",
+        "content": "Key features include: Platform Independent, Object-Oriented, Robust, Secure, Multithreaded, Architecture Neutral, Portable, and High Performance."
+      },
+      {
+        "id": "lesson-3",
+        "title": "Java Editions: JSE, JEE, JME",
+        "duration": "15 mins",
+        "content": "Java Standard Edition (JSE) is for core APIs. Java Enterprise Edition (JEE) adds web and enterprise features. Java Micro Edition (JME) is for mobile and embedded devices."
+      },
+      {
+        "id": "lesson-4",
+        "title": "Java Installation and JDK Setup",
+        "duration": "25 mins",
+        "content": "Download JDK (Java Development Kit) from Oracle or OpenJDK, install it, and set up your system PATH variable to point to the JDK bin directory."
+      },
+      {
+        "id": "lesson-5",
+        "title": "JVM, JRE, and JDK",
+        "duration": "20 mins",
+        "content": "JDK is the development toolkit. JRE provides libraries and runtime environments. JVM (Java Virtual Machine) executes the compiled Java bytecode."
+      },
+      {
+        "id": "lesson-6",
+        "title": "First Java Program",
+        "duration": "20 mins",
+        "content": "A simple HelloWorld program:\n```java\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, JavaVerse!\");\n    }\n}\n```"
+      },
+      {
+        "id": "lesson-7",
+        "title": "Java Program Structure",
+        "duration": "15 mins",
+        "content": "Every Java program must have a class. The entry point is always `public static void main(String[] args)`. Code statement blocks are wrapped in curly braces."
+      },
+      {
+        "id": "lesson-8",
+        "title": "Comments in Java",
+        "duration": "10 mins",
+        "content": "Java supports single-line comments using `//`, multi-line comments using `/* ... */`, and documentation comments using `/** ... */`."
+      },
+      {
+        "id": "lesson-9",
+        "title": "Variables",
+        "duration": "15 mins",
+        "content": "Variables are containers for storing data. Declare variables with a type, e.g., `int speedLimit = 80;`. Java is strongly typed."
+      },
+      {
+        "id": "lesson-10",
+        "title": "Data Types",
+        "duration": "20 mins",
+        "content": "Primitive types: byte, short, int, long, float, double, char, boolean. Non-primitive types: String, Arrays, Classes, Interfaces."
+      },
+      {
+        "id": "lesson-11",
+        "title": "Type Casting",
+        "duration": "15 mins",
+        "content": "Widening casting (automatic) converts smaller to larger types. Narrowing casting (manual) converts larger to smaller, e.g., `int x = (int) 5.99;`."
+      },
+      {
+        "id": "lesson-12",
+        "title": "Operators",
+        "duration": "20 mins",
+        "content": "Arithmetic (+, -, *, /), Relational (==, !=, <, >), Logical (&&, ||, !), Assignment (=, +=), Bitwise (&, |), and Ternary (condition ? x : y)."
+      },
+      {
+        "id": "lesson-13",
+        "title": "User Input using Scanner",
+        "duration": "25 mins",
+        "content": "Use `java.util.Scanner` to read input:\n```java\nimport java.util.Scanner;\nScanner scanner = new Scanner(System.in);\nSystem.out.print(\"Enter name: \");\nString name = scanner.nextLine();\n```"
+      }
+    ]
+  },
+  {
+    "id": "course-2",
+    "title": "Java Control Flow, Arrays & Strings",
+    "description": "Master loops, conditions, multidimensional arrays, string manipulations, methods, and recursion.",
+    "instructor": "Sarah Connor",
+    "duration": "10 hours",
+    "difficulty": "Beginner",
+    "category": "Core Java",
+    "lessons": [
+      {
+        "id": "lesson-14",
+        "title": "Conditional Statements",
+        "duration": "15 mins",
+        "content": "Use `if`, `else if`, and `else` to control code path based on boolean expressions. Example: `if (age >= 18) { ... }`."
+      },
+      {
+        "id": "lesson-15",
+        "title": "Switch Statement",
+        "duration": "20 mins",
+        "content": "The `switch` statement selects one of many code blocks to execute based on a variable value. Supports byte, short, char, int, String, and Enums."
+      },
+      {
+        "id": "lesson-16",
+        "title": "Loops",
+        "duration": "25 mins",
+        "content": "Java supports `for` loops, `while` loops, `do-while` loops, and `for-each` loops (enhanced for loop) for iterating collections/arrays."
+      },
+      {
+        "id": "lesson-17",
+        "title": "Break and Continue",
+        "duration": "15 mins",
+        "content": "Use `break` to jump out of a loop. Use `continue` to break one iteration in the loop and continue with the next iteration."
+      },
+      {
+        "id": "lesson-18",
+        "title": "Arrays",
+        "duration": "20 mins",
+        "content": "An array is a collection of similar types of elements at contiguous memory locations. Example: `int[] numbers = {1, 2, 3, 4, 5};`."
+      },
+      {
+        "id": "lesson-19",
+        "title": "Two-Dimensional Arrays",
+        "duration": "25 mins",
+        "content": "A multi-dimensional array is an array of arrays. Declared as: `int[][] matrix = new int[3][3];` or initialized with values."
+      },
+      {
+        "id": "lesson-20",
+        "title": "Strings",
+        "duration": "20 mins",
+        "content": "Strings represent a sequence of characters. In Java, Strings are immutable objects. String literals are stored in the String Pool."
+      },
+      {
+        "id": "lesson-21",
+        "title": "String Methods",
+        "duration": "20 mins",
+        "content": "Useful methods: `length()`, `toLowerCase()`, `toUpperCase()`, `indexOf()`, `substring()`, `equals()`, `replace()`, `trim()`."
+      },
+      {
+        "id": "lesson-22",
+        "title": "StringBuilder and StringBuffer",
+        "duration": "25 mins",
+        "content": "Used to create mutable strings. `StringBuffer` is synchronized (thread-safe), while `StringBuilder` is not synchronized and is faster."
+      },
+      {
+        "id": "lesson-23",
+        "title": "Methods",
+        "duration": "20 mins",
+        "content": "A method is a block of code which only runs when it is called. You can pass data (parameters) into it and return values."
+      },
+      {
+        "id": "lesson-24",
+        "title": "Method Overloading",
+        "duration": "20 mins",
+        "content": "Allows multiple methods to have the same name but different parameters (by number, type, or order). Overloading is compile-time polymorphism."
+      },
+      {
+        "id": "lesson-25",
+        "title": "Recursion",
+        "duration": "25 mins",
+        "content": "The technique of making a method call itself. Requires a base case to terminate execution. Example: calculating factorials or Fibonacci series."
+      },
+      {
+        "id": "lesson-26",
+        "title": "Command Line Arguments",
+        "duration": "15 mins",
+        "content": "Arguments passed to the Java program at execution time. Accessed in the main method parameter `String[] args`."
+      }
+    ]
+  },
+  {
+    "id": "course-3",
+    "title": "Object-Oriented Programming (OOP) in Java",
+    "description": "Understand classes, constructors, encapsulation, inheritance, polymorphism, interfaces, and packages.",
+    "instructor": "Dr. James Gosling",
+    "duration": "12 hours",
+    "difficulty": "Intermediate",
+    "category": "Core Java",
+    "lessons": [
+      {
+        "id": "lesson-27",
+        "title": "Classes and Objects",
+        "duration": "20 mins",
+        "content": "A Class is a blueprint or template for creating objects. An Object is an instance of a class containing states (attributes) and behaviors (methods)."
+      },
+      {
+        "id": "lesson-28",
+        "title": "Constructors",
+        "duration": "20 mins",
+        "content": "A constructor is a special block of code similar to a method that initializes newly created objects. It has no return type and shares the class name."
+      },
+      {
+        "id": "lesson-29",
+        "title": "Constructor Overloading",
+        "duration": "20 mins",
+        "content": "A class can have multiple constructors with different parameter lists. It helps initialize objects in different ways."
+      },
+      {
+        "id": "lesson-30",
+        "title": "this Keyword",
+        "duration": "15 mins",
+        "content": "`this` refers to the current object instance. Useful to differentiate field names from parameter names, call other constructors, etc."
+      },
+      {
+        "id": "lesson-31",
+        "title": "static Keyword",
+        "duration": "20 mins",
+        "content": "`static` belongs to the class rather than instances. Used for static variables (shared memory) and static methods (called without creating objects)."
+      },
+      {
+        "id": "lesson-32",
+        "title": "Encapsulation",
+        "duration": "20 mins",
+        "content": "Wrapping code and data together into a single unit. Achieved by making class variables `private` and exposing public getters and setters."
+      },
+      {
+        "id": "lesson-33",
+        "title": "Inheritance",
+        "duration": "25 mins",
+        "content": "A mechanism where one class acquires properties and behaviors of a parent class. Achieved using the `extends` keyword."
+      },
+      {
+        "id": "lesson-34",
+        "title": "Types of Inheritance",
+        "duration": "20 mins",
+        "content": "Java supports Single, Multilevel, and Hierarchical inheritance. Multiple inheritance is NOT supported via classes (to avoid Diamond Problem), but is supported via interfaces."
+      },
+      {
+        "id": "lesson-35",
+        "title": "super Keyword",
+        "duration": "20 mins",
+        "content": "`super` is a reference variable used to refer to immediate parent class objects (methods, constructors, or variables)."
+      },
+      {
+        "id": "lesson-36",
+        "title": "Method Overriding",
+        "duration": "20 mins",
+        "content": "When a subclass provides a specific implementation for a method declared in the parent class. Overriding is runtime polymorphism. Requires `@Override` annotation."
+      },
+      {
+        "id": "lesson-37",
+        "title": "Polymorphism",
+        "duration": "25 mins",
+        "content": "The ability of an object to take on many forms. Compile-time: Method Overloading. Runtime: Method Overriding (Dynamic Method Dispatch)."
+      },
+      {
+        "id": "lesson-38",
+        "title": "Abstraction",
+        "duration": "20 mins",
+        "content": "Hiding implementation details and showing only functionality to the user. Achieved using abstract classes and interfaces."
+      },
+      {
+        "id": "lesson-39",
+        "title": "Abstract Classes",
+        "duration": "25 mins",
+        "content": "A class declared with the `abstract` keyword. Cannot be instantiated. Can contain both abstract methods (no body) and concrete methods."
+      },
+      {
+        "id": "lesson-40",
+        "title": "Interfaces",
+        "duration": "25 mins",
+        "content": "A blueprint of a class containing static constants and abstract methods. Since Java 8, it can also have default and static methods. Declared using `interface`."
+      },
+      {
+        "id": "lesson-41",
+        "title": "Multiple Inheritance using Interfaces",
+        "duration": "20 mins",
+        "content": "A Java class can implement multiple interfaces, allowing it to inherit specifications and default implementations from multiple sources."
+      },
+      {
+        "id": "lesson-42",
+        "title": "Packages",
+        "duration": "15 mins",
+        "content": "A namespace that groups a set of related classes, interfaces, and sub-packages. Declared using the `package` keyword at the top of a file."
+      },
+      {
+        "id": "lesson-43",
+        "title": "Access Modifiers",
+        "duration": "20 mins",
+        "content": "Controls access visibility: `private` (class-only), `default` (package-only), `protected` (package & subclass), and `public` (accessible anywhere)."
+      },
+      {
+        "id": "lesson-44",
+        "title": "final Keyword",
+        "duration": "15 mins",
+        "content": "Used to restrict changes. Final variable: cannot be reassigned (constant). Final method: cannot be overridden. Final class: cannot be inherited."
+      },
+      {
+        "id": "lesson-45",
+        "title": "Object Class",
+        "duration": "15 mins",
+        "content": "`java.lang.Object` is the root of the class hierarchy. Every class has Object as a superclass. Key methods: `toString()`, `equals()`, `hashCode()`, `clone()`."
+      },
+      {
+        "id": "lesson-46",
+        "title": "Inner Classes",
+        "duration": "20 mins",
+        "content": "A class defined within another class. Can access all variables and methods of the outer class (including private ones)."
+      },
+      {
+        "id": "lesson-47",
+        "title": "Anonymous Classes",
+        "duration": "20 mins",
+        "content": "An inner class without a name, declared and instantiated in a single statement. Useful when you need to override a method of a class/interface on-the-fly."
+      },
+      {
+        "id": "lesson-48",
+        "title": "Enum",
+        "duration": "20 mins",
+        "content": "An Enum is a special class representing a group of constants (unchangeable variables). Example: `enum Level { LOW, MEDIUM, HIGH }`."
+      }
+    ]
+  },
+  {
+    "id": "course-4",
+    "title": "Exceptions & Collections: Standard APIs",
+    "description": "Learn exception handling, custom exceptions, file handling, serialization, and Java Collections framework basics.",
+    "instructor": "Katy Sierra",
+    "duration": "11 hours",
+    "difficulty": "Intermediate",
+    "category": "Core Java",
+    "lessons": [
+      {
+        "id": "lesson-49",
+        "title": "Exception Handling",
+        "duration": "20 mins",
+        "content": "An exception is an event that disrupts the normal flow of instructions. Handling prevents program crashes. Core concepts include Checked vs Unchecked."
+      },
+      {
+        "id": "lesson-50",
+        "title": "try, catch, finally",
+        "duration": "20 mins",
+        "content": "`try` block contains risky code. `catch` block handles exceptions. `finally` block executes regardless of an exception (useful for cleanup)."
+      },
+      {
+        "id": "lesson-51",
+        "title": "throw and throws",
+        "duration": "20 mins",
+        "content": "`throw` is used to explicitly throw an exception. `throws` keyword is used in method declarations to declare exceptions that might be thrown."
+      },
+      {
+        "id": "lesson-52",
+        "title": "Custom Exceptions",
+        "duration": "25 mins",
+        "content": "Create your own exception class by extending the `Exception` class (checked) or the `RuntimeException` class (unchecked)."
+      },
+      {
+        "id": "lesson-53",
+        "title": "File Handling",
+        "duration": "20 mins",
+        "content": "Performing read, write, create, or delete operations on files in Java. Handled via stream and character classes in `java.io`."
+      },
+      {
+        "id": "lesson-54",
+        "title": "File Class",
+        "duration": "15 mins",
+        "content": "Represented by `java.io.File`. Used to retrieve file properties, check if a file/dir exists, create directories, and delete files."
+      },
+      {
+        "id": "lesson-55",
+        "title": "FileReader and FileWriter",
+        "duration": "20 mins",
+        "content": "Character-stream classes used to read characters from a file and write characters to a file respectively."
+      },
+      {
+        "id": "lesson-56",
+        "title": "BufferedReader and BufferedWriter",
+        "duration": "20 mins",
+        "content": "Wraps Reader/Writer to buffer characters. Speeds up operations. Example: `new BufferedReader(new FileReader(\"data.txt\"))`."
+      },
+      {
+        "id": "lesson-57",
+        "title": "Serialization and Deserialization",
+        "duration": "25 mins",
+        "content": "Serialization: converting an object to a byte stream. Deserialization: restoring the object from the byte stream. Class must implement `Serializable`."
+      },
+      {
+        "id": "lesson-58",
+        "title": "Collections Framework",
+        "duration": "20 mins",
+        "content": "An architecture for storing and manipulating groups of objects. Provides interfaces like List, Set, Queue, Map and classes like ArrayList."
+      },
+      {
+        "id": "lesson-59",
+        "title": "ArrayList",
+        "duration": "25 mins",
+        "content": "A resizable array implementation of the `List` interface. Permits all elements including null. Fast random access."
+      },
+      {
+        "id": "lesson-60",
+        "title": "LinkedList",
+        "duration": "20 mins",
+        "content": "Doubly-linked list implementation of `List` and `Deque`. Faster insertions/deletions at ends compared to ArrayList but slower random access."
+      },
+      {
+        "id": "lesson-61",
+        "title": "Vector",
+        "duration": "15 mins",
+        "content": "A legacy synchronized (thread-safe) resizable list. Extends AbstractList. Slower than ArrayList due to synchronization overhead."
+      },
+      {
+        "id": "lesson-62",
+        "title": "Stack",
+        "duration": "15 mins",
+        "content": "Represents a last-in-first-out (LIFO) stack of objects. Inherits from Vector. Standard operations: `push()`, `pop()`, `peek()`."
+      },
+      {
+        "id": "lesson-63",
+        "title": "Queue",
+        "duration": "20 mins",
+        "content": "Designed for holding elements prior to processing. Standard FIFO order. Core methods: `add()`, `poll()`, `peek()`."
+      },
+      {
+        "id": "lesson-64",
+        "title": "PriorityQueue",
+        "duration": "20 mins",
+        "content": "An unbounded priority queue. Elements are ordered according to their natural ordering or a custom Comparator."
+      },
+      {
+        "id": "lesson-65",
+        "title": "HashSet",
+        "duration": "20 mins",
+        "content": "Implements the `Set` interface, backed by a HashMap. No duplicate elements. Offers constant time performance for basic operations."
+      }
+    ]
+  },
+  {
+    "id": "course-5",
+    "title": "Advanced Java Collections & Utility APIs",
+    "description": "Deep dive into maps, sets, generics, wrapper classes, sorting, regex, and the modern Date/Time API.",
+    "instructor": "Katy Sierra",
+    "duration": "10 hours",
+    "difficulty": "Intermediate",
+    "category": "Core Java",
+    "lessons": [
+      {
+        "id": "lesson-66",
+        "title": "LinkedHashSet",
+        "duration": "15 mins",
+        "content": "Hash table and linked list implementation of the Set interface. Maintains insertion order of elements."
+      },
+      {
+        "id": "lesson-67",
+        "title": "TreeSet",
+        "duration": "20 mins",
+        "content": "Implements NavigableSet, backed by a TreeMap. Elements are sorted in ascending natural order or using a custom Comparator."
+      },
+      {
+        "id": "lesson-68",
+        "title": "HashMap",
+        "duration": "25 mins",
+        "content": "Hash table based implementation of the `Map` interface. Stores key-value pairs. Permits null keys and values. Non-synchronized."
+      },
+      {
+        "id": "lesson-69",
+        "title": "LinkedHashMap",
+        "duration": "20 mins",
+        "content": "Extends HashMap, maintaining a doubly-linked list running through all its entries. Preserves insertion order."
+      },
+      {
+        "id": "lesson-70",
+        "title": "TreeMap",
+        "duration": "20 mins",
+        "content": "Red-Black tree based NavigableMap implementation. Keys are stored in sorted order. Null keys are not allowed."
+      },
+      {
+        "id": "lesson-71",
+        "title": "Iterator",
+        "duration": "15 mins",
+        "content": "An object that can be used to loop through collections (like List and Set). Provides methods: `hasNext()`, `next()`, `remove()`."
+      },
+      {
+        "id": "lesson-72",
+        "title": "Comparable and Comparator",
+        "duration": "25 mins",
+        "content": "`Comparable` defines natural sorting of class via `compareTo()`. `Comparator` defines custom external sorting rules via `compare()`."
+      },
+      {
+        "id": "lesson-73",
+        "title": "Generics",
+        "duration": "25 mins",
+        "content": "Allows types (classes and methods) to be parameterized. Provides compile-time type safety. Example: `List<String> list = new ArrayList<>();`."
+      },
+      {
+        "id": "lesson-74",
+        "title": "Wrapper Classes",
+        "duration": "15 mins",
+        "content": "Provides a way to use primitive data types as objects. Example: Integer for int, Double for double, Character for char."
+      },
+      {
+        "id": "lesson-75",
+        "title": "Autoboxing and Unboxing",
+        "duration": "15 mins",
+        "content": "Autoboxing: automatic conversion of primitives to wrapper class objects. Unboxing: automatic conversion of wrapper objects to primitives."
+      },
+      {
+        "id": "lesson-76",
+        "title": "Date and Time API",
+        "duration": "25 mins",
+        "content": "Introduced in Java 8 under package `java.time`. Includes immutable classes like `LocalDate`, `LocalTime`, `LocalDateTime`, `ZonedDateTime`."
+      },
+      {
+        "id": "lesson-77",
+        "title": "Regular Expressions",
+        "duration": "25 mins",
+        "content": "API for defining string patterns for search and validation. Handled via `Pattern` and `Matcher` classes in `java.util.regex`."
+      }
+    ]
+  },
+  {
+    "id": "course-6",
+    "title": "Multithreading, Lambdas & Streams",
+    "description": "Unlock high performance concurrency, functional interfaces, Lambda expressions, Streams API, and reflection.",
+    "instructor": "Brian Goetz",
+    "duration": "12 hours",
+    "difficulty": "Advanced",
+    "category": "Core Java",
+    "lessons": [
+      {
+        "id": "lesson-78",
+        "title": "Multithreading",
+        "duration": "20 mins",
+        "content": "Process of executing multiple threads simultaneously. Maximizes CPU utilization. Threads are lightweight sub-processes."
+      },
+      {
+        "id": "lesson-79",
+        "title": "Thread Class",
+        "duration": "20 mins",
+        "content": "Extending `java.lang.Thread` is one way to create a thread. Override `run()` method and start with `thread.start()`."
+      },
+      {
+        "id": "lesson-80",
+        "title": "Runnable Interface",
+        "duration": "20 mins",
+        "content": "Implementing `Runnable` is the preferred way to create threads as it keeps class inheritance open. Pass it to a Thread constructor."
+      },
+      {
+        "id": "lesson-81",
+        "title": "Thread Lifecycle",
+        "duration": "20 mins",
+        "content": "States: New, Runnable, Blocked, Waiting, Timed Waiting, Terminated. Transitioned via start, sleep, wait, notify, etc."
+      },
+      {
+        "id": "lesson-82",
+        "title": "Thread Synchronization",
+        "duration": "25 mins",
+        "content": "Restricts multiple threads from accessing shared resources concurrently to avoid data inconsistency. Achieved using `synchronized` blocks/methods."
+      },
+      {
+        "id": "lesson-83",
+        "title": "Inter-thread Communication",
+        "duration": "25 mins",
+        "content": "Allows threads to communicate using `wait()`, `notify()`, and `notifyAll()` methods from the Object class."
+      },
+      {
+        "id": "lesson-84",
+        "title": "Deadlock",
+        "duration": "20 mins",
+        "content": "A situation where two or more threads are blocked forever, waiting for each other to release locks they hold."
+      },
+      {
+        "id": "lesson-85",
+        "title": "Executor Framework",
+        "duration": "25 mins",
+        "content": "Separates thread execution from creation. Provides thread pools to manage asynchronous tasks efficiently. Uses `ExecutorService`."
+      },
+      {
+        "id": "lesson-86",
+        "title": "Lambda Expressions",
+        "duration": "25 mins",
+        "content": "A concise way to represent anonymous functions. Uses the syntax `(parameters) -> { body }`. Enables functional programming in Java."
+      },
+      {
+        "id": "lesson-87",
+        "title": "Functional Interfaces",
+        "duration": "20 mins",
+        "content": "An interface with exactly one abstract method. Annotate with `@FunctionalInterface`. Common types: Predicate, Consumer, Function, Supplier."
+      },
+      {
+        "id": "lesson-88",
+        "title": "Stream API",
+        "duration": "30 mins",
+        "content": "Introduced in Java 8. Performs functional operations on collections (filter, map, reduce, collect) in a declarative pipeline."
+      },
+      {
+        "id": "lesson-89",
+        "title": "Method References",
+        "duration": "20 mins",
+        "content": "Syntactic shortcut for lambda expressions calling existing methods. Format: `ClassName::methodName`. Example: `System.out::println`."
+      },
+      {
+        "id": "lesson-90",
+        "title": "Optional Class",
+        "duration": "20 mins",
+        "content": "A container object which may or may not contain a non-null value. Helps avoid checking for `null` values and NullPointerExceptions."
+      },
+      {
+        "id": "lesson-91",
+        "title": "Java Modules",
+        "duration": "25 mins",
+        "content": "Introduced in Java 9. Groups packages and resources. Configured in `module-info.java` to declare exports and requirements."
+      },
+      {
+        "id": "lesson-92",
+        "title": "Reflection API",
+        "duration": "25 mins",
+        "content": "Enables inspection and modification of classes, fields, methods, constructors at runtime, even private ones."
+      },
+      {
+        "id": "lesson-93",
+        "title": "Annotations",
+        "duration": "20 mins",
+        "content": "Metadata added to code. Built-in: `@Override`, `@Deprecated`, `@SuppressWarnings`. Custom annotations can be declared with `@interface`."
+      }
+    ]
+  },
+  {
+    "id": "course-7",
+    "title": "Java Databases, Networking & Tooling",
+    "description": "Connect to databases using JDBC, build TCP/UDP socket connections, use Maven/Gradle build tools, and test using JUnit.",
+    "instructor": "Sarah Connor",
+    "duration": "10 hours",
+    "difficulty": "Advanced",
+    "category": "Databases & Tools",
+    "lessons": [
+      {
+        "id": "lesson-94",
+        "title": "JDBC Introduction",
+        "duration": "20 mins",
+        "content": "Java Database Connectivity (JDBC) is a standard API to connect Java applications with relational databases like MySQL or PostgreSQL."
+      },
+      {
+        "id": "lesson-95",
+        "title": "JDBC Drivers",
+        "duration": "15 mins",
+        "content": "A software component enabling Java application interaction with a database. Types include: JDBC-ODBC Bridge, Native-API, Network-Protocol, and Thin Driver."
+      },
+      {
+        "id": "lesson-96",
+        "title": "Database Connection",
+        "duration": "25 mins",
+        "content": "Connect using `DriverManager.getConnection(url, user, password)`. Requires importing the appropriate database driver dependency."
+      },
+      {
+        "id": "lesson-97",
+        "title": "CRUD Operations with JDBC",
+        "duration": "30 mins",
+        "content": "Using the JDBC Statement interface to execute SQL queries: CREATE, READ, UPDATE, and DELETE. Employs `executeUpdate()` and `executeQuery()`."
+      },
+      {
+        "id": "lesson-98",
+        "title": "PreparedStatement",
+        "duration": "25 mins",
+        "content": "Precompiled SQL statement interface. Improves performance and prevents SQL Injection attacks by binding parameters with dynamic values."
+      },
+      {
+        "id": "lesson-99",
+        "title": "CallableStatement",
+        "duration": "20 mins",
+        "content": "Interface used to execute SQL stored procedures and functions from a Java application."
+      },
+      {
+        "id": "lesson-100",
+        "title": "Transaction Management",
+        "duration": "25 mins",
+        "content": "Ensures data integrity. Turn off auto-commit using `connection.setAutoCommit(false)`. Manually commit with `commit()` or rollback with `rollback()`."
+      },
+      {
+        "id": "lesson-101",
+        "title": "Java Networking",
+        "duration": "20 mins",
+        "content": "Connecting applications across machines. Located under `java.net`. Relies on protocols like TCP (reliable) and UDP (connectionless)."
+      },
+      {
+        "id": "lesson-102",
+        "title": "Socket Programming",
+        "duration": "25 mins",
+        "content": "TCP connection mechanism. Uses `ServerSocket` in host systems to wait for client connections, and `Socket` to initialize request channels."
+      },
+      {
+        "id": "lesson-103",
+        "title": "URL and URLConnection",
+        "duration": "20 mins",
+        "content": "Class `URL` points to resource paths on the web. `URLConnection` opens communications link to retrieve webpage strings or files."
+      },
+      {
+        "id": "lesson-104",
+        "title": "HTTP Requests",
+        "duration": "25 mins",
+        "content": "Using Java's modern HttpClient (Java 11+) to build GET/POST HTTP requests, configure request headers, and receive payloads asynchronously."
+      },
+      {
+        "id": "lesson-105",
+        "title": "JavaFX Introduction",
+        "duration": "20 mins",
+        "content": "A software platform for creating desktop applications with GUI components. Replaces older AWT and Swing frameworks."
+      },
+      {
+        "id": "lesson-106",
+        "title": "Maven and Gradle Basics",
+        "duration": "20 mins",
+        "content": "Build automation and dependency management tools. Maven uses `pom.xml` configurations. Gradle uses groovy/kotlin `build.gradle` scripts."
+      },
+      {
+        "id": "lesson-107",
+        "title": "Unit Testing with JUnit",
+        "duration": "25 mins",
+        "content": "Standard framework to write repeatable unit tests. Uses assertions and annotations like `@Test`, `@BeforeEach`, `@AfterEach`."
+      },
+      {
+        "id": "lesson-108",
+        "title": "Logging with Log4j",
+        "duration": "20 mins",
+        "content": "Logging library to capture application logs. Allows logging at different levels: TRACE, DEBUG, INFO, WARN, ERROR, FATAL."
+      }
+    ]
+  },
+  {
+    "id": "course-8",
+    "title": "Professional Java: Web & Spring Boot",
+    "description": "Learn servlets, Spring Boot framework, building REST APIs, ORM with Hibernate, security JWT, Docker, and deployment.",
+    "instructor": "Brian Goetz",
+    "duration": "14 hours",
+    "difficulty": "Professional",
+    "category": "Enterprise Java",
+    "lessons": [
+      {
+        "id": "lesson-109",
+        "title": "Servlet Basics",
+        "duration": "20 mins",
+        "content": "Servlets are Java programs running on a web server (e.g. Tomcat) handling incoming HTTP client requests and returning HTML responses."
+      },
+      {
+        "id": "lesson-110",
+        "title": "JSP Basics",
+        "duration": "20 mins",
+        "content": "JavaServer Pages (JSP) is a server-side technology to create dynamic web pages. Allows writing Java code inside HTML using tags."
+      },
+      {
+        "id": "lesson-111",
+        "title": "Spring Framework Introduction",
+        "duration": "25 mins",
+        "content": "Enterprise application framework. Key features include Dependency Injection (DI) and Aspect Oriented Programming (AOP)."
+      },
+      {
+        "id": "lesson-112",
+        "title": "Spring Boot Introduction",
+        "duration": "25 mins",
+        "content": "Opinionated extension of Spring. Eliminates boilerplates with auto-configuration and embedded servers (Tomcat) for fast startup."
+      },
+      {
+        "id": "lesson-113",
+        "title": "REST API Development",
+        "duration": "30 mins",
+        "content": "Create REST APIs using Spring Boot. Employs controllers annotated with `@RestController` mapping HTTP routes with JSON data bindings."
+      },
+      {
+        "id": "lesson-114",
+        "title": "Spring Boot CRUD API",
+        "duration": "30 mins",
+        "content": "Build endpoints to execute CRUD operations on an entity, mapping methods using `@GetMapping`, `@PostMapping`, `@PutMapping`, `@DeleteMapping`."
+      },
+      {
+        "id": "lesson-115",
+        "title": "Spring Data JPA",
+        "duration": "25 mins",
+        "content": "Framework that makes database access easy by using repositories mapping Java Entity classes to database tables without SQL code."
+      },
+      {
+        "id": "lesson-116",
+        "title": "Hibernate ORM",
+        "duration": "25 mins",
+        "content": "An Object-Relational Mapping (ORM) provider. Translates Java objects into database records, implementing the JPA specification."
+      },
+      {
+        "id": "lesson-117",
+        "title": "Authentication and JWT",
+        "duration": "30 mins",
+        "content": "Secure APIs using JSON Web Tokens (JWT). Client signs in, receives token, and passes token in HTTP Authorization headers on subsequent calls."
+      },
+      {
+        "id": "lesson-118",
+        "title": "Microservices Basics",
+        "duration": "25 mins",
+        "content": "Architectural style splitting applications into collection of small autonomous services communicating via REST or message queues."
+      },
+      {
+        "id": "lesson-119",
+        "title": "Docker for Java Applications",
+        "duration": "25 mins",
+        "content": "Package Java applications in containers. Write a Dockerfile containing a base image, copies jar, exposes port, and executes java command."
+      },
+      {
+        "id": "lesson-120",
+        "title": "Deploying Java Applications",
+        "duration": "20 mins",
+        "content": "Package using `mvn package` to build a `.jar` or `.war` file, then host on cloud platforms, VPS instances, or Kubernetes clusters."
+      }
+    ]
+  }
+]

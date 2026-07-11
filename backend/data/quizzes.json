@@ -1,0 +1,130 @@
+[
+  {
+    "id": "q-1",
+    "courseId": "course-1",
+    "question": "Which component of Java is responsible for running bytecode?",
+    "options": ["JDK", "JRE", "JVM", "JIT Compiler"],
+    "answer": 2,
+    "explanation": "The JVM (Java Virtual Machine) is the engine that executes Java bytecode by translating it to machine-specific code."
+  },
+  {
+    "id": "q-2",
+    "courseId": "course-1",
+    "question": "What is the size of the float data type in Java?",
+    "options": ["8 bits", "16 bits", "32 bits", "64 bits"],
+    "answer": 2,
+    "explanation": "A float in Java occupies 32 bits (4 bytes) of single-precision floating point memory."
+  },
+  {
+    "id": "q-3",
+    "courseId": "course-1",
+    "question": "Which of these is not a valid Java identifier?",
+    "options": ["_value123", "$money", "2ndValue", "myClass"],
+    "answer": 2,
+    "explanation": "Java identifiers cannot begin with numbers. Therefore, '2ndValue' is invalid."
+  },
+  {
+    "id": "q-4",
+    "courseId": "course-2",
+    "question": "Which loop executes at least once even if the condition is false?",
+    "options": ["for loop", "while loop", "do-while loop", "for-each loop"],
+    "answer": 2,
+    "explanation": "The do-while loop evaluates its condition at the end of the block, ensuring the body runs at least once."
+  },
+  {
+    "id": "q-5",
+    "courseId": "course-2",
+    "question": "What is the return type of the equalsIgnoreCase() method in String?",
+    "options": ["int", "boolean", "String", "void"],
+    "answer": 1,
+    "explanation": "equalsIgnoreCase() compares two strings ignoring case considerations and returns a boolean (true/false)."
+  },
+  {
+    "id": "q-6",
+    "courseId": "course-2",
+    "question": "How do you declare a multidimensional array in Java?",
+    "options": ["int arr = new int[2,2];", "int[][] arr = new int[2][2];", "int[] arr = new int[2][2];", "int arr[][] = new int[2,2];"],
+    "answer": 1,
+    "explanation": "Multidimensional arrays are declared with nested brackets for each dimension, e.g. int[][] arr = new int[2][2];"
+  },
+  {
+    "id": "q-7",
+    "courseId": "course-3",
+    "question": "Which keyword prevents a class from being inherited in Java?",
+    "options": ["static", "abstract", "final", "private"],
+    "answer": 2,
+    "explanation": "The final keyword, when applied to a class, restricts it from being subclassed (inherited)."
+  },
+  {
+    "id": "q-8",
+    "courseId": "course-3",
+    "question": "What is it called when a subclass has a method with the same name and parameters as a method in its superclass?",
+    "options": ["Method Overloading", "Method Overriding", "Method Duplication", "Constructor Call"],
+    "answer": 1,
+    "explanation": "Method Overriding occurs when a subclass defines a specific implementation for a method already present in the superclass."
+  },
+  {
+    "id": "q-9",
+    "courseId": "course-3",
+    "question": "Which access modifier gives the narrowest visibility range?",
+    "options": ["public", "protected", "private", "default"],
+    "answer": 2,
+    "explanation": "The private modifier restricts access strictly to within the declaring class itself, providing the narrowest visibility."
+  },
+  {
+    "id": "q-10",
+    "courseId": "course-4",
+    "question": "Which class is the superclass of all Exception types in Java?",
+    "options": ["Error", "Throwable", "RuntimeException", "Object"],
+    "answer": 1,
+    "explanation": "The Throwable class is the root class of the Java Exception hierarchy. Both Exception and Error inherit from it."
+  },
+  {
+    "id": "q-11",
+    "courseId": "course-4",
+    "question": "Which Collection implementation maintains a last-in-first-out (LIFO) stack?",
+    "options": ["Queue", "ArrayList", "Stack", "HashSet"],
+    "answer": 2,
+    "explanation": "The Stack class represents a LIFO collection of objects and inherits from Vector."
+  },
+  {
+    "id": "q-12",
+    "courseId": "course-5",
+    "question": "Which Map implementation preserves the insertion order of elements?",
+    "options": ["HashMap", "TreeMap", "LinkedHashMap", "Hashtable"],
+    "answer": 2,
+    "explanation": "LinkedHashMap runs a doubly-linked list through all its entries, maintaining their insertion sequence."
+  },
+  {
+    "id": "q-13",
+    "courseId": "course-6",
+    "question": "Which interface should be implemented to define a task run by a Thread?",
+    "options": ["Thread", "Callable", "Runnable", "Executable"],
+    "answer": 2,
+    "explanation": "The Runnable interface defines a single method run() and is used to define thread execution tasks."
+  },
+  {
+    "id": "q-14",
+    "courseId": "course-6",
+    "question": "Which feature of Java 8 allows passing behavior directly as arguments to methods?",
+    "options": ["Generics", "Lambda Expressions", "Annotations", "Reflection"],
+    "answer": 1,
+    "explanation": "Lambda expressions act as anonymous functions, facilitating functional programming by letting you pass code blocks as arguments."
+  },
+  {
+    "id": "q-15",
+    "courseId": "course-7",
+    "question": "Which class is used to prevent SQL injection when executing database queries in JDBC?",
+    "options": ["Statement", "PreparedStatement", "CallableStatement", "ResultSet"],
+    "answer": 1,
+    "explanation": "PreparedStatement compiles query templates first and binds parameters later, preventing malicious injection strings from altering SQL logic."
+  },
+  {
+    "id": "q-16",
+    "courseId": "course-8",
+    "question": "Which Spring Boot annotation is used to make a class respond to REST HTTP endpoints?",
+    "options": ["@Controller", "@Repository", "@Service", "@RestController"],
+    "answer": 3,
+    "explanation": "@RestController combines @Controller and @ResponseBody, serializing returned objects directly into standard JSON payloads."
+  }
+]

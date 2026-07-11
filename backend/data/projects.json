@@ -1,0 +1,159 @@
+[
+  {
+    "id": "proj-1",
+    "title": "Calculator Application",
+    "difficulty": "Beginner",
+    "description": "A console-based basic calculator that performs arithmetic calculations including addition, subtraction, multiplication, and division.",
+    "features": [
+      "Standard arithmetic operations (+, -, *, /)",
+      "Floating-point calculations",
+      "Input validation using Scanner",
+      "Interactive loop to perform multiple calculations"
+    ],
+    "technologies": ["Java SE", "Scanner Class", "Loops", "Conditional Logic"]
+  },
+  {
+    "id": "proj-2",
+    "title": "Student Management System",
+    "difficulty": "Beginner",
+    "description": "A terminal application to manage student records including details, courses enrolled, grades, and fee balances.",
+    "features": [
+      "Add new student profiles",
+      "Assign unique 5-digit student IDs",
+      "Enroll students in pre-configured courses",
+      "Track fees paid and remaining tuition balance",
+      "View student current status"
+    ],
+    "technologies": ["Java OOP", "Constructors", "Arrays", "Static Fields"]
+  },
+  {
+    "id": "proj-3",
+    "title": "Library Management System",
+    "difficulty": "Beginner",
+    "description": "A console catalog system to manage books in a library, tracks issuance, returns, and borrower catalogs.",
+    "features": [
+      "Add, update, and search book catalogs",
+      "Check out a book (reduces available quantity)",
+      "Return a checked-out book",
+      "Search books by Title, Author, or ISBN"
+    ],
+    "technologies": ["Core Java", "Class Inheritance", "Encapsulation", "Array Lists"]
+  },
+  {
+    "id": "proj-4",
+    "title": "Bank Management System",
+    "difficulty": "Intermediate",
+    "description": "An interactive banking system simulating checking and savings accounts, balances, interests, deposits, and withdrawals.",
+    "features": [
+      "Create Savings and Checking account instances",
+      "Deposit and withdraw operations with boundary checks",
+      "Interest calculation based on account type",
+      "Transfer funds between accounts safely"
+    ],
+    "technologies": ["Abstraction", "Inheritance", "Polymorphism", "Exception Handling"]
+  },
+  {
+    "id": "proj-5",
+    "title": "Employee Payroll System",
+    "difficulty": "Intermediate",
+    "description": "An application to manage corporate employees, calculate monthly payroll based on salary type, and generate slips.",
+    "features": [
+      "Store Full-Time and Part-Time employees",
+      "Abstract wage calculation (monthly salary vs hourly rates)",
+      "Add and remove employee profiles dynamically",
+      "Display payroll summary reports"
+    ],
+    "technologies": ["Java Collections", "Abstract Classes", "Array Lists", "Encapsulation"]
+  },
+  {
+    "id": "proj-6",
+    "title": "Quiz Application",
+    "difficulty": "Intermediate",
+    "description": "An interactive console quiz application containing timed questions, real-time score assessment, and performance summaries.",
+    "features": [
+      "Multiple-choice question slides",
+      "Timer-controlled answering window",
+      "Track score counters and accuracy percentages",
+      "Display correct answers in review screen"
+    ],
+    "technologies": ["Java Threads", "Scanner", "Collections Framework", "Time API"]
+  },
+  {
+    "id": "proj-7",
+    "title": "To-Do List Application",
+    "difficulty": "Beginner",
+    "description": "Manage tasks efficiently. Create, check off, update description, and delete items from a command-line list.",
+    "features": [
+      "Create tasks with deadlines and priority",
+      "Mark tasks as completed",
+      "Edit task descriptions",
+      "Save tasks locally to a text file"
+    ],
+    "technologies": ["File handling (io)", "Scanner", "ArrayList", "Loops"]
+  },
+  {
+    "id": "proj-8",
+    "title": "Hotel Reservation System",
+    "difficulty": "Intermediate",
+    "description": "Find and book hotel rooms. Manage room categories, reservations, billings, and check-out logs.",
+    "features": [
+      "View available hotel rooms by category (Deluxe, Suite, etc.)",
+      "Book room and store guest details",
+      "Calculate checkout bills including taxes and amenities",
+      "Display room booking schedules"
+    ],
+    "technologies": ["Java OOP", "Lists", "Maps", "Custom Exception Handling"]
+  },
+  {
+    "id": "proj-9",
+    "title": "Online Examination System",
+    "difficulty": "Advanced",
+    "description": "A comprehensive exam dashboard featuring login profiles, question templates, timers, auto-submission, and grading metrics.",
+    "features": [
+      "Student login credentials and session verification",
+      "Select exam subjects",
+      "Countdown timer with auto-submit on expiry",
+      "Real-time grading and performance analytics dashboard"
+    ],
+    "technologies": ["Swing/JavaFX GUI", "Multithreading", "File I/O", "OOP design"]
+  },
+  {
+    "id": "proj-10",
+    "title": "Java JDBC CRUD Project",
+    "difficulty": "Advanced",
+    "description": "A backend database utility using SQL databases to perform CRUD operations on database tables using JDBC statements.",
+    "features": [
+      "Establish SQL database connection securely",
+      "Insert, select, update, and delete records dynamically",
+      "Prevent SQL injections using PreparedStatements",
+      "Implement transaction rollbacks on execution failures"
+    ],
+    "technologies": ["JDBC API", "SQL Database", "PreparedStatements", "DriverManager"]
+  },
+  {
+    "id": "proj-11",
+    "title": "Spring Boot Student API",
+    "difficulty": "Advanced",
+    "description": "A modern RESTful API that handles student operations, database mappings, exception handling, and query pagination.",
+    "features": [
+      "Expose standard REST endpoints (/api/v1/students)",
+      "Database integration with Spring Data JPA",
+      "Request body validation and custom error handling",
+      "Database seeding and mock data configuration"
+    ],
+    "technologies": ["Spring Boot", "Spring Data JPA", "H2/MySQL Database", "Maven"]
+  },
+  {
+    "id": "proj-12",
+    "title": "E-Commerce Backend API",
+    "difficulty": "Advanced",
+    "description": "A fully functional e-commerce API supporting product catalogs, user authentication, shopping carts, order checkouts, and JWT security.",
+    "features": [
+      "User authentication and authorization using Spring Security + JWT",
+      "Create and search product catalog using category filters",
+      "Manage shopping cart items per logged-in session",
+      "Place order and generate invoices"
+    ],
+    "technologies": ["Spring Boot", "Spring Security", "JWT Authentication", "Hibernate", "PostgreSQL"]
+  }
+]
